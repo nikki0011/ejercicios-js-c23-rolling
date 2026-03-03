@@ -13,13 +13,14 @@
 
 // * mostrar nombre
 
-// let naMe, lastName, age;
-// naMe = prompt("Ingrese su Nombre");
-// lastName = prompt("Ingrese su apellido");
-// age = Number(prompt("Ingrese su edad"));
-// console.log("Name and Lastname: " + naMe + " " + lastName);
-// console.log("Age: " + age);
-// alert("Name and Lastname: " + naMe + " " + lastName + "\n" + "Age: " + age);
+let naMe, lastName, age;
+naMe = prompt("Ingrese su Nombre");
+lastName = prompt("Ingrese su apellido");
+age = Number(prompt("Ingrese su edad"));
+console.log("Name and Lastname: " + naMe + " " + lastName);
+console.log("Age: " + age);
+alert("Name and Lastname: " + naMe + " " + lastName + "\n" + "Age: " + age);
+document.writeln("Name and Lastname: " + naMe + " " + lastName + '<br/>'+"Age: " + age );
 
 // *------------------------------------
 
@@ -47,7 +48,6 @@
 
 // *-----------------------------
 
-
 // *Convertir grados Fahrenheit a Celsius: Crear un algoritmo que permita al usuario ingresar una temperatura en grados Fahrenheit y convertirla a grados Celsius. La fórmula para convertir de Fahrenheit a Celsius es: C= (5/9)​*(F−32)
 
 // let gradosF, gradosc;
@@ -56,7 +56,6 @@
 // alert(gradosc + '°C')
 
 // *---------------------
-
 
 // *Calcular el perímetro y área de un rectángulo: Crear un algoritmo que permita al usuario ingresar el largo y el ancho de un rectángulo, y calcular su perímetro y área.
 
@@ -70,8 +69,6 @@
 // alert('Permímetro: ' + perimetro + '\n' + 'Área: ' + area)
 
 // *--------------------
-
-
 
 // * //Calcular el precio con descuento:
 //*Crear un algoritmo que permita ingresar el precio de un producto
@@ -92,7 +89,6 @@
 // }
 
 // * --------------------------------
-
 
 // *par e impar
 
