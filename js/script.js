@@ -98,4 +98,4 @@
 
 // let num
 // num= Number(prompt('Ingrese un numero'))
-// num%2 == 0 ? alert('El numero '+ num + ' es Par') : alert('El numero ' + num + ' es Impar')
+// num%2 == 0? alert('El numero '+ num + ' es Par') : alert('El numero ' + num + ' es Impar')
