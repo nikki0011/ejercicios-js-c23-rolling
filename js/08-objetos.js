@@ -18,9 +18,9 @@ const pelicula = {
 
   // metodos
   reproducir: function () {
-    console.log("Reproduciendo");
-  },
-  stop: () => console.log("Se acabo la peli"),
+    const texto=`<p class='lead'>Comenzo la reporucción de la película ${this.titulo}</p>`},
+  stop: () => 
+    console.log("Se acabo la peli")
 };
 
 console.log(pelicula);
@@ -54,3 +54,10 @@ pelicula.estado = true
 pelicula.estado=false
 pantalla.innerHTML+=`Estado fuera del bucle: ${pelicula.estado}`
 
+// eliminar una propiedad del objeto
+delete pelicula.estado
+console.log(pelicula.estado)
+
+//  usando los metodos
+pelicula.reproducir()
+pelicula.stop()
