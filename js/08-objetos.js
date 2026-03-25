@@ -17,12 +17,40 @@ const pelicula = {
   añoEstreno: 2026,
 
   // metodos
-    reproducir:function(){
-        console.log('Reproduciendo')
-
-    },
-    stop: ()=>
-        console.log('Se acabo la peli')
+  reproducir: function () {
+    console.log("Reproduciendo");
+  },
+  stop: () => console.log("Se acabo la peli"),
 };
 
-console.log(pelicula)
+console.log(pelicula);
+
+const pantalla = document.getElementById('pantalla')
+pantalla.innerHTML = `<p>${pelicula}</p>`
+
+// mostrar las propiedad de un objeto
+pantalla.innerHTML += `<p>Objeto pelicula</p>`
+pantalla.innerHTML += `<p>Titulo: ${pelicula.titulo}</p>`
+pantalla.innerHTML += `<p>Duración: ${pelicula.duracion}</p>`
+pantalla.innerHTML += `<p>Año: ${pelicula['añoEstreno']}</p>`
+
+// mostrar todas las propiedaes del objeto
+let propiedadesPelicula='<h2>Propiedades del Objeto Pelicula: </h2>'
+for(const propiedad in pelicula){
+  if(typeof pelicula[propiedad] !== 'function'){
+const valor = pelicula[propiedad]
+ propiedadesPelicula += `<p>${propiedad}: ${valor}</p>`
+  }
+  
+}
+
+pantalla.innerHTML += propiedadesPelicula
+
+// agregar propiedades al objeto
+
+pelicula.estado = true
+
+// modificar propiedades del objeto
+pelicula.estado=false
+pantalla.innerHTML+=`Estado fuera del bucle: ${pelicula.estado}`
+
